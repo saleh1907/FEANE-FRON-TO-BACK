@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\FeaneFrontToBack\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8E292B0F-8DAC-4591-8C4C-1EC35EC400FD}|FeaneFrontToBack\\FeaneFrontToBack.csproj|c:\\users\\acer\\newrepo\\consoleapp1\\feanefronttoback\\feanefronttoback\\controllers\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E292B0F-8DAC-4591-8C4C-1EC35EC400FD}|FeaneFrontToBack\\FeaneFrontToBack.csproj|solutionrelative:feanefronttoback\\controllers\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E292B0F-8DAC-4591-8C4C-1EC35EC400FD}|FeaneFrontToBack\\FeaneFrontToBack.csproj|c:\\users\\acer\\newrepo\\consoleapp1\\feanefronttoback\\feanefronttoback\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E292B0F-8DAC-4591-8C4C-1EC35EC400FD}|FeaneFrontToBack\\FeaneFrontToBack.csproj|solutionrelative:feanefronttoback\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E292B0F-8DAC-4591-8C4C-1EC35EC400FD}|FeaneFrontToBack\\FeaneFrontToBack.csproj|c:\\users\\acer\\newrepo\\consoleapp1\\feanefronttoback\\feanefronttoback\\views\\menu\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8E292B0F-8DAC-4591-8C4C-1EC35EC400FD}|FeaneFrontToBack\\FeaneFrontToBack.csproj|solutionrelative:feanefronttoback\\views\\menu\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E292B0F-8DAC-4591-8C4C-1EC35EC400FD}|FeaneFrontToBack\\FeaneFrontToBack.csproj|c:\\users\\acer\\newrepo\\consoleapp1\\feanefronttoback\\feanefronttoback\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8E292B0F-8DAC-4591-8C4C-1EC35EC400FD}|FeaneFrontToBack\\FeaneFrontToBack.csproj|solutionrelative:feanefronttoback\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E292B0F-8DAC-4591-8C4C-1EC35EC400FD}|FeaneFrontToBack\\FeaneFrontToBack.csproj|c:\\users\\acer\\newrepo\\consoleapp1\\feanefronttoback\\feanefronttoback\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E292B0F-8DAC-4591-8C4C-1EC35EC400FD}|FeaneFrontToBack\\FeaneFrontToBack.csproj|solutionrelative:feanefronttoback\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E292B0F-8DAC-4591-8C4C-1EC35EC400FD}|FeaneFrontToBack\\FeaneFrontToBack.csproj|c:\\users\\acer\\newrepo\\consoleapp1\\feanefronttoback\\feanefronttoback\\feanefronttoback.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8E292B0F-8DAC-4591-8C4C-1EC35EC400FD}|FeaneFrontToBack\\FeaneFrontToBack.csproj|solutionrelative:feanefronttoback\\feanefronttoback.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\FeaneFrontToBack\\FeaneFrontToBack\\Views\\menu\\Index.cshtml",
+              "RelativeDocumentMoniker": "FeaneFrontToBack\\Views\\menu\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\FeaneFrontToBack\\FeaneFrontToBack\\Views\\menu\\Index.cshtml",
+              "RelativeToolTip": "FeaneFrontToBack\\Views\\menu\\Index.cshtml",
+              "ViewState": "AgIAAJ0DAAAAAAAAAAAAAK4DAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T21:12:59.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\FeaneFrontToBack\\FeaneFrontToBack\\Views\\home\\Index.cshtml",
+              "RelativeDocumentMoniker": "FeaneFrontToBack\\Views\\home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\FeaneFrontToBack\\FeaneFrontToBack\\Views\\home\\Index.cshtml",
+              "RelativeToolTip": "FeaneFrontToBack\\Views\\home\\Index.cshtml",
+              "ViewState": "AgIAABYFAAAAAAAAAAAiwCoFAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T20:49:03.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "homeController.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\FeaneFrontToBack\\FeaneFrontToBack\\Controllers\\homeController.cs",
+              "RelativeDocumentMoniker": "FeaneFrontToBack\\Controllers\\homeController.cs",
+              "ToolTip": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\FeaneFrontToBack\\FeaneFrontToBack\\Controllers\\homeController.cs",
+              "RelativeToolTip": "FeaneFrontToBack\\Controllers\\homeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T20:47:21.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "menuController.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\FeaneFrontToBack\\FeaneFrontToBack\\Controllers\\menuController.cs",
+              "RelativeDocumentMoniker": "FeaneFrontToBack\\Controllers\\menuController.cs",
+              "ToolTip": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\FeaneFrontToBack\\FeaneFrontToBack\\Controllers\\menuController.cs",
+              "RelativeToolTip": "FeaneFrontToBack\\Controllers\\menuController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T21:11:32.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\FeaneFrontToBack\\FeaneFrontToBack\\Program.cs",
+              "RelativeDocumentMoniker": "FeaneFrontToBack\\Program.cs",
+              "ToolTip": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\FeaneFrontToBack\\FeaneFrontToBack\\Program.cs",
+              "RelativeToolTip": "FeaneFrontToBack\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T20:44:00.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FeaneFrontToBack",
+              "DocumentMoniker": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\FeaneFrontToBack\\FeaneFrontToBack\\FeaneFrontToBack.csproj",
+              "RelativeDocumentMoniker": "FeaneFrontToBack\\FeaneFrontToBack.csproj",
+              "ToolTip": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\FeaneFrontToBack\\FeaneFrontToBack\\FeaneFrontToBack.csproj",
+              "RelativeToolTip": "FeaneFrontToBack\\FeaneFrontToBack.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-18T20:45:22.697Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
